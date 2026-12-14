@@ -1,0 +1,15 @@
+{
+  "name": "WhatUp",
+  "short_name": "WhatUp",
+  "description": "Text Zent's iFruit, a real phone made to look like the one in GTA VI.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEEDEA",
+  "theme_color": "#F9F8F6",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>WhatUp</title>
+  <meta name="description" content="Text Zent's iFruit: a real phone made to look like the one in GTA VI.">
+  <meta name="theme-color" content="#F9F8F6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="WhatUp">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- sign in -->
+  <section id="signin" class="screen hidden">
+    <div class="center">
+      <img class="logo" src="icons/icon.svg" alt="">
+      <h1>WhatUp</h1>
+      <p class="sub">Text <b>Zent's iFruit</b>, a real phone made to look like the one in GTA VI.</p>
+      <button id="google" class="pill-btn">Sign in with Google</button>
+      <p class="fine">Your name, profile picture and messages show up on the phone and may appear in a YouTube video. Don't send anything private.</p>
+    </div>
+  </section>
+
+  <!-- profile -->
+  <section id="profile" class="screen hidden">
+    <header class="bar">
+      <button id="profile-back" class="back hidden" aria-label="Back">&#x2039;</button>
+      <div class="title">Your profile</div>
+      <div class="spacer"></div>
+    </header>
+    <div class="center">
+      <label class="avatar-edit">
+        <img id="avatar-preview" alt="">
+        <span id="avatar-initial"></span>
+        <span class="cam">&#x1F4F7;</span>
+        <input id="avatar-file" type="file" accept="image/*" hidden>
+      </label>
+      <p class="hint">Tap the picture to change it</p>
+      <input id="name" class="field" maxlength="30" placeholder="Your name" autocomplete="nickname">
+      <button id="save-profile" class="pill-btn">Save</button>
+      <p class="fine">Shown on the phone with your messages, and maybe in the video.</p>
+      <button id="signout" class="link">Sign out</button>
+    </div>
+  </section>
+
+  <!-- chat -->
+  <section id="chat" class="screen hidden">
+    <header class="bar">
+      <div class="spacer"></div>
+      <div class="title">Zent's iFruit<div class="members">a real phone</div></div>
+      <button id="open-profile" class="head-avatar" aria-label="Your profile"><img id="me-avatar" alt=""><span id="me-initial"></span></button>
+    </header>
+    <main id="thread" class="wallpaper"></main>
+    <footer class="composer">
+      <label class="cam-btn" aria-label="Send a photo">
+        <svg viewBox="0 0 24 24"><path d="M9 4h6l1.6 2H20a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        <input id="photo-file" type="file" accept="image/*" hidden>
+      </label>
+      <textarea id="text" rows="1" maxlength="500" placeholder="Message"></textarea>
+      <button id="send" class="send" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z" fill="#fff"/></svg></button>
+    </footer>
+    <div id="toast" class="toast hidden"></div>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
