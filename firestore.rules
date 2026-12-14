@@ -3,14 +3,14 @@ rules_version = '2';
 // WhatUp: people text "Zent's iFruit" (a real Samsung J3) from the web app.
 //
 // - Senders sign in with Google. Each one has one chat: /chats/{theirUid}.
-// - The phone signs in with its own anonymous account (PHONE_UID) and is the only
+// - The phone signs in with its own anonymous account (EybPAHeaZbgC7482ytpNTVTRCIx1) and is the only
 //   account that can read every chat, reply, and block people.
 // - Anonymous accounts other than the phone can do nothing.
 // - Limits: 500 characters a message, one message every 5 seconds, photos under ~300 KB.
 service cloud.firestore {
   match /databases/{db}/documents {
     function isPhone() {
-      return request.auth != null && request.auth.uid == 'PHONE_UID';
+      return request.auth != null && request.auth.uid == 'EybPAHeaZbgC7482ytpNTVTRCIx1';
     }
     function isGoogle() {
       return request.auth != null && request.auth.token.firebase.sign_in_provider == 'google.com';
