@@ -2,7 +2,7 @@
 
 Text **Zent's iFruit**, a real Samsung Galaxy J3 rebuilt to look and work like the phone in GTA VI.
 
-Open it on your phone: **https://albertoflj.github.io/whatup/**, sign in with Google, set your name and picture, and send a message. On an iPhone, Share → Add to Home Screen makes it an app.
+Open it on your phone: **https://isthiszent.github.io/whatup/**, sign in with Google, set your name and picture, and send a message. On an iPhone, Share → Add to Home Screen makes it an app.
 
 - The phone answers with GTA-style reply options written by Claude Haiku.
 - Your name, profile picture and messages appear on the phone and may appear in a YouTube video. Don't send anything private.
